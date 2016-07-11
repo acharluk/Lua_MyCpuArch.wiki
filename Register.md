@@ -1,1 +1,0 @@
-A register is a component which saves one N-bit value
